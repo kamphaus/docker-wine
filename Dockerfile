@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
-ARG BASE_IMAGE=ghcr.io/kamphaus/docker-remote-desktop:resolute@sha256:33565ef028d995b2971080531fbff10cd75e9232ec1598e3fdef6ebc1c8d180c
+ARG BASE_IMAGE=ghcr.io/kamphaus/docker-remote-desktop:resolute@sha256:6cf00f9f9df592d6d2d9bf9fcf035adf940ac52d5cf5ee0d020dfad47d217311
 FROM ${BASE_IMAGE}
 USER 0
 
